@@ -1,3 +1,3 @@
 # gearlock-archive
 
-See [Releases](/releases)
+See [Releases](https://github.com/supremegamers/gearlock-archive/releases)
